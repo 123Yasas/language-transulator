@@ -1,0 +1,8 @@
+{
+  "name": "VoxSync AI - YouTube Video Translator",
+  "description": "An advanced AI platform that translates YouTube video content in real-time. Features speech-to-text simulation, neural translation, and synchronized multilingual subtitles powered by Gemini.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
